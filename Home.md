@@ -4,7 +4,7 @@ This project is an implementation of a Coffee Shop, designed to offer a seamless
 
 * **User Registration and Authentication:** Users can create accounts, log in securely, and manage their profiles.
 
-* **Product Catalog:** A comprehensive catalog of coffee products, each with detailed descriptions, pricing, and images.
+* **Product Catalog:** A catalog of coffee products, each with detailed descriptions, pricing, and images.
 
 * **Shopping Cart:** Users can add products to their cart, update quantities, and remove items as needed.
 
