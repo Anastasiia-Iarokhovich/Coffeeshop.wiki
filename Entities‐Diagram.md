@@ -1,5 +1,5 @@
 ## Diagramm
-<img width="600" alt="coffeeshop-entities-diagram" src="https://github.com/user-attachments/assets/d9e8ce73-61a4-4169-b845-f4e721b679d3">
+<img width="406" alt="coffeeshop-entities-diagram" src="https://github.com/user-attachments/assets/454bd734-f527-4e5b-b809-cd203c082c23">
 
 ## Description
 * User and Cart: One user can have one cart.
