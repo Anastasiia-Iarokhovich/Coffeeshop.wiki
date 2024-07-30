@@ -47,7 +47,7 @@ rmdir /s /q .git
 
 ---
 
-## How to add a new branch in Git, do some changes and than merge this branch with the main branch
+## How to add a new branch in Git and than merge this branch with the main branch
 
 1. Create a new branch: git checkout -b feature-branch  
 2. Stage changes: git add .  
