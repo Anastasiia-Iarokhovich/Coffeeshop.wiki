@@ -5,7 +5,7 @@
 ## Description
 * User and Cart: One user can have one cart.
 * User and Order: One user can have multiple orders.
-* User can have multiple authentication tokens.
+* User and Authentication: One user can have multiple authentication tokens.
 * Cart and CartItem: One cart can contain multiple items.
 * CartItem and Coffee: One cart item corresponds to one type of coffee.
 * Order and OrderItem: One order can include multiple items.
