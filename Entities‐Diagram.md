@@ -1,9 +1,11 @@
 ## Diagramm
-<img width="650" alt="coffeeshop-entities-diagram" src="https://github.com/user-attachments/assets/454bd734-f527-4e5b-b809-cd203c082c23">
+<img width="650" alt="coffeeshop-entities-diagram" src="https://github.com/user-attachments/assets/6ce2ca51-20ef-4145-99f7-afb663196a50">
+
 
 ## Description
 * User and Cart: One user can have one cart.
 * User and Order: One user can have multiple orders.
+* User can have multiple authentication tokens.
 * Cart and CartItem: One cart can contain multiple items.
 * CartItem and Coffee: One cart item corresponds to one type of coffee.
 * Order and OrderItem: One order can include multiple items.
